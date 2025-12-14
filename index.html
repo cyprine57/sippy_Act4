@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body
+    class="min-h-screen bg-green-900 text-green-50 flex items-center justify-center"
+    style="font-family: 'Montserrat', sans-serif"
+  >
+    <div class="w-full max-w-4xl p-4 space-y-4">
+      <!-- Top controls -->
+      <div class="flex flex-wrap gap-3 items-end bg-green-800 p-3 rounded-xl">
+        <button
+          id="get"
+          class="px-3 py-2 rounded-lg bg-green-400 text-slate-900 text-sm"
+        >
+          Test
+        </button>
+
+        <div class="flex flex-col text-xs">
+          <label>Identity value</label>
+          <input
+            id="identity"
+            type="number"
+            class="mt-1 px-2 py-1 rounded bg-green-100 text-slate-900 text-sm"
+          />
+        </div>
+
+        <button
+          id="post"
+          class="px-3 py-2 rounded-lg bg-green-500 text-slate-900 text-sm"
+        >
+          Send
+        </button>
+
+        <button
+          id="get2"
+          class="px-3 py-2 rounded-lg bg-green-200 text-slate-900 text-sm"
+        >
+          Fetch
+        </button>
+      </div>
+
+      <!-- Status messages -->
+      <div class="space-x-3 text-sm">
+        <span id="success" class="text-green-300 font-semibold"></span>
+        <span id="error" class="text-red-300 font-semibold"></span>
+        <span id="message" class="italic"></span>
+      </div>
+
+      <!-- Tabs -->
+      <div class="space-x-2">
+        <button
+          class="tab px-3 py-1 bg-green-200 text-slate-900 rounded-full text-sm"
+        >
+          Apple
+        </button>
+        <button
+          class="tab px-3 py-1 bg-green-200 text-slate-900 rounded-full text-sm"
+        >
+          Orange
+        </button>
+        <button
+          class="tab px-3 py-1 bg-green-200 text-slate-900 rounded-full text-sm"
+        >
+          Banana
+        </button>
+      </div>
+
+      <!-- Tab content -->
+      <div class="bg-green-800 p-3 rounded-lg space-y-1 text-sm">
+        <div id="title" class="text-lg font-semibold text-green-200"></div>
+        <div id="description"></div>
+      </div>
+
+      <!-- Users table + pagination -->
+      <div class="space-y-2">
+        <div class="bg-white rounded-lg">
+          <table id="users" class="min-w-full text-sm text-left text-slate-900">
+            <tr class="header bg-green-100">
+              <th class="py-2 px-4">First Name</th>
+              <th class="py-2 px-4">Last Name</th>
+              <th class="py-2 px-4">Age</th>
+            </tr>
+          </table>
+        </div>
+        <div class="space-x-2">
+          <button
+            id="previous"
+            class="h-8 px-3 rounded bg-green-200 text-slate-900 text-sm"
+          >
+            Previous
+          </button>
+          <button
+            id="next"
+            class="h-8 px-3 rounded bg-green-200 text-slate-900 text-sm"
+          >
+            Next
+          </button>
+        </div>
+      </div>
+
+      <!-- Search section -->
+      <div class="bg-green-800 p-3 rounded-lg space-y-2 text-sm">
+        <div class="flex items-center gap-2">
+          <span>Lookup ID:</span>
+          <input
+            id="id-number"
+            class="px-2 py-1 rounded bg-green-100 text-slate-900"
+          />
+          <button
+            id="search-id"
+            class="px-3 py-1 rounded bg-green-300 text-slate-900"
+          >
+            Search
+          </button>
+        </div>
+        <div id="search-error" class="text-red-300 hidden">
+          Something went wrong
+        </div>
+        <div class="space-y-1">
+          <div id="id"></div>
+          <div id="first"></div>
+          <div id="last"></div>
+          <div id="age"></div>
+        </div>
+      </div>
+    </div>
+    <script src="js/1.js"></script>
+    <script src="js/2.js"></script>
+  </body>
+</html>
